@@ -1,0 +1,9 @@
+{
+  "name": "Smart Personal Expense Tracker",
+  "short_name": "Expense Tracker",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f7f7fb",
+  "theme_color": "#6d5dfc",
+  "icons": []
+}
